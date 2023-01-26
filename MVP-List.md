@@ -1,4 +1,4 @@
-1. Hosting on Render (02/03/23)
+# 1. Hosting on Render (02/03/23)
 2. User auth, creation of account (02/4/2023-02/05/2023)
 - Users can sign up, sign in, log in, check profile and wishlist
 - Users who are not logged in will be unable to book a reservation or add a rental to their wishlist

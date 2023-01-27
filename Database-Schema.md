@@ -21,18 +21,18 @@
 ---
 | column Name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| host_id       | integer   | not null, indexed, foreign key |
-| title         | string    | not null                       |
-| description   | text      | not null                       |
-| city          | string    | not null, indexed              |
-| state         | string    | not nul, indexed               |
-| country       | string    | not null, indexed              |
-| zip_code      | integer   | not null, indexed              |
-| nightly_price | integer   | not null                       |
-| num_beds      | integer   | not null                       |
-| num_bedrooms  | integer   | not null                       |
-| num_bathrooms | integer   | not null                       |
-| pets          | boolean   | not null                       |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| `id`            | integer   | not null, primary key          |
+| `host_id`       | integer   | not null, indexed, foreign key |
+| `title`         | string    | not null                       |
+| `description`   | text      | not null                       |
+| `city`          | string    | not null, indexed              |
+| `state`         | string    | not nul, indexed               |
+| `country`       | string    | not null, indexed              |
+| `zip_code`      | integer   | not null, indexed              |
+| `nightly_price` | integer   | not null                       |
+| `num_beds`      | integer   | not null                       |
+| `num_bedrooms`  | integer   | not null                       |
+| `num_bathrooms` | integer   | not null                       |
+| `pets`          | boolean   | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |

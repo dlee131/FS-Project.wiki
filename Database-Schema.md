@@ -1,2 +1,2 @@
-> blockquote
+`code`
 ---

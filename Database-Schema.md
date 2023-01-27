@@ -42,9 +42,9 @@
 - index on `state`
 - index on `country`
 - index on `zip_code`
-- has_many `reviews`
-- has_many `reservations`
-- belongs_to `host`
+- `has_many reviews`
+- `has_many reservations`
+- `belongs_to host`
 
 `reservations`
 ---
@@ -61,8 +61,8 @@
 
 - index on `user_id`
 - index on `listing_id`
-- belongs_to `user`
-- belongs_ to `listing`
+- `belongs_to user`
+- `belongs_ to listing`
  
 `reviews`
 ---
@@ -78,5 +78,5 @@
 
 - index on `user_id`
 - index on `listing_id`
-- belongs_to `user`
-- belongs_to `listing`
+- `belongs_to user`
+- `belongs_to listing`

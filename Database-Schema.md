@@ -37,4 +37,14 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
+- index on `host_id`
+- index on `city`
+- index on `state`
+- index on `country`
+- index on `zip_code`
+- has_many `reviews`
+- has_many `reservations`
+- belongs_to `host`
+
+ 
 

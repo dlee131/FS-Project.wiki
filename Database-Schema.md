@@ -33,7 +33,7 @@
 | `num_beds`      | integer   | not null                       |
 | `num_bedrooms`  | integer   | not null                       |
 | `num_bathrooms` | integer   | not null                       |
-| `pets`          | boolean   | not null                       |
+| `pets_allowed`          | boolean   | not null                       |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 

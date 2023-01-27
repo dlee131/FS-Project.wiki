@@ -11,21 +11,18 @@
 - Users can click a specific listing to see listing details page
 - Each listing consists of title, description and comments/reviews
 
-# 4. Google Maps (02/15/2023-02/16/2023)
-
-- Users will be able to access google maps to know the exact location of where the rental(s) is located
-
-# 5. Reservations (02/13/2023-02/14/2023)
+# 4. Reservations (02/13/2023-02/14/2023)
 
 - Only logged in users will be able to make reservations for rental
-- Logged in users will also be able to cancel/update reservations  
+- Logged in users will also be able to cancel/update reservations 
+
+# 5. Google Maps (02/15/2023-02/16/2023)
+
+- Users will be able to access google maps to know the exact location of where the rental(s) is located
+ 
 # 6. Reviews (02/15/2023-02/16/2023)
 
 - Users are able to see reviews/comments of rentals
 - Only logged in users are able to create/delete/update reviews/comments
 
-# 7(Bonus). Searching/Filtering
-
-- Users will be able to filter prices, bedrooms, beds, bathrooms, type of place(Entire place or Private room)
-
-# 8. Production Readme (02/16/2023-02/17/2023 overnight)
+# 7. Production Readme (02/16/2023-02/17/2023 overnight)

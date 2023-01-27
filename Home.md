@@ -1,6 +1,6 @@
 Welcome to the FS-Project wiki!
 
-# ... Proposal
+Design Documents
 
 + [MVP List](mvp-list)
 + [Schema](schema)

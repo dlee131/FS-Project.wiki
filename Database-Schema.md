@@ -16,7 +16,6 @@
 - index on `session_token, unique: true`
 - `has_many reservations`
 - `has_many listings`
-
-#`listings`
+`listings`
 
 

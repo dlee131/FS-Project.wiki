@@ -7,8 +7,9 @@
 
 # 3. Listings (02/06/2023-02/09/2023)
 
-- Regardless of logged in or not, users will be able to see all rentals available
-- Only logged in users will be able to add/delete/update/read their wishlist
+- Regardless of logged in or not, users will be able to see all listings available
+- Users can click a specific listing to see listing details page
+- Each listing consists of title, description and comments/reviews
 
 # 4. Google Maps (02/15/2023-02/16/2023)
 
@@ -17,7 +18,7 @@
 # 5. Reservations (02/13/2023-02/14/2023)
 
 - Only logged in users will be able to make reservations for rental
-- Logged in users will also be able to delete/update reservations  
+- Logged in users will also be able to cancel/update reservations  
 # 6. Reviews (02/15/2023-02/16/2023)
 
 - Users are able to see reviews/comments of rentals

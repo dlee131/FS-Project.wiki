@@ -1,4 +1,3 @@
+# Postgres Database Schema
 `users`
 ---
-
-hiihi

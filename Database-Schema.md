@@ -50,14 +50,14 @@
 ---
 | column Name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| listing_id  | integer   | not null, indexed, foreign key |
-| num_guests  | integer   | not null                       |
-| start_date  | datetime  | not null                       |
-| end_date    | datetime  | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `listing_id`  | integer   | not null, indexed, foreign key |
+| `num_guests`  | integer   | not null                       |
+| `start_date`  | datetime  | not null                       |
+| `end_date`    | datetime  | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 - index on `user_id`
 - index on `listing_id`

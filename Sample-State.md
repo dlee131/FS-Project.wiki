@@ -11,7 +11,7 @@
         2: {
           id: 2,
           username: "letmestayatyourplace247",
-          email: "letmein@gmail.com"
+          email: "pleaseacceptme@gmail.com"
         },
         10: {
           id: 10,
@@ -28,12 +28,27 @@
             city: "East Meadow",
             state: "NY",
             country: "United States of America",
-            zip_code: "13902",
-            nightly_price: "250",
-            num_beds: "2",
-            num_bedrooms: "2",
-            num_bathrooms: "3",
-            pets_allowed: "true"
+            zipCode: 13902,
+            nightlyPrice: 250,
+            numBeds: 2,
+            numBedrooms: 2,
+            numBathrooms: 3,
+            petsAllowed: true
+        },
+        4: {
+            id: 4,
+            hostId: 2,
+            title: "Bob's",
+            description: "Bob's is the greatest airbnb!!",
+            city: "Fresh Meadows",
+            state: "NY",
+            country: "United States of America",
+            zipCode: 12451,
+            nightlyPrice: 1250,
+            numBeds: 7,
+            numBedrooms: 5,
+            numBathrooms: 10,
+            petsAllowed: false
         }
     },
     reservations: {

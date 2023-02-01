@@ -6,7 +6,7 @@ Live Link
 
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Backend Routes](backend routes)
++ [Frontend Routes](frontend routes)
 + [Wireframe](wireframes)

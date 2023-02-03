@@ -5,10 +5,10 @@ HTML
 API Endpoints
 ---
 `users`
-- `GET /api/users` - returns user information of displayed listing
 - `POST /api/users` - signing up a user
 
 `session`
+- `GET /api/session` - restore session
 - `POST /api/session` - log in
 - `DELETE /api/session` - log out
 
@@ -16,7 +16,7 @@ API Endpoints
 - `GET /api/listings` - returns relevant listings
 - `GET /api/listings/:id` - returns a specific listing
 - `POST /api/listings` - creates a listing
-- `PATCH /api/listings/:id` - edits a specific listing
+- `PATCH /api/listings/:id` - updates a specific listing
 - `DELETE /api/listings/:id` - deletes a specific listing
 
 `reservations`
